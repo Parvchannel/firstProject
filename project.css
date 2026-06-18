@@ -1,0 +1,281 @@
+*{  
+    margin: 0px;
+    padding: 0px;
+    background-color: #2f312c;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.c1{
+    background-color:#DDDDDD;
+    height: 3.333333vh;
+    width:  3.333333vh;
+    border: 1px;
+}
+
+#mbox{
+left: 55vh;
+    position:absolute;
+    height: 100vh;
+    width: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    
+    
+    background-color: #DDDDDD;
+    
+}
+
+
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #ffffff;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+        padding: 12px 16px;
+        z-index: 1;
+    }
+
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+
+.dropbtn {
+    background-color:black;
+    color:rgb(255, 255, 255);
+    padding: 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    height: 6.5359vh;
+    
+    
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #000000;
+    
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    background-color:black;
+    color:white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    font-size: larger;
+
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+#navbar{
+    height: 6.5359vh;
+    display: flex;
+    width: 100vmax;
+    position:absolute;
+    top: 0px;
+    background-color: black;
+    z-index: 0;
+}
+
+#footer{
+    height: 13.07189vh;
+   width: 100vmax;
+    position:absolute;
+top: 800vh; 
+
+background-color: rgb(0, 0, 0);
+z-index: 0;
+}
+p{
+    background-color: black;
+    color: #DDDDDD;
+    padding: auto;
+    margin: auto;
+    left: auto;
+}
+pre{
+    color: white;
+
+}
+#pre1{
+
+    font-size: 2.6143vh;
+    background-color: black;
+}
+
+#pre2{
+    background-color: black;
+}
+
+#para2{
+    font-size: 2.6143vh;
+}
+
+#para2div{
+    position: absolute;
+    top: 650vh;
+}
+
+#blackbox{
+
+    height: 15vh;
+    width: 15vh;
+    background-color: black;
+    position: absolute;
+    left: 10vh;
+}
+
+
+#greybox{
+
+    height: 15vh;
+    width: 15vh;
+    background-color: grey;
+    position: absolute;
+    left: 10vh;
+}
+
+#para1{
+    font-size: 3vh;
+}
+
+#techused{
+
+    position: absolute;
+    left: 250px;
+      height: 13.07189vh;
+}
+#triestocatch1{
+    display: none;
+}
+    
+    #triestorun1{
+        display: none;
+    }
+    #para2div1{
+        display: none;
+
+    }
+
+    #diagram{
+        position: absolute;
+        top: 120vh;
+        width: 70vw;
+        left: 15vw;
+      
+    }
+
+
+@media( max-width : 1000px){
+
+    #footer{
+        width: 225vmax;
+        top: 400vh;
+    }
+
+    #navbar{
+        width: 225vmax;
+    }
+}
+
+
+
+
+@media( max-width : 1000px){
+
+    #diagram{
+        top: 100vh;
+        width: 100vw;
+        left: 0px;
+    }
+    #para2div1{
+        display: block;
+        position: absolute;
+        top: 110vh;
+    }
+
+#triestocatch1{
+    display: block;
+    position: absolute;
+    top:150vw ;
+    left:40vw;
+
+}
+
+#triestorun1{
+    display: block;
+    position: absolute;
+    top: 190vw;
+    left:40vw;
+}
+    #mbox{
+
+        top: 10vh;
+        left: 0px;
+        width: 100vw;
+        height: 100vw;
+    }
+
+    .c1{
+        height: 3.333333333vw;
+        width:  3.333333333vw;
+    }
+
+    #footer{
+        top: 400vh;
+        width: 100vw;
+
+    }
+    #navbar{
+        width: 100vw;
+    }
+    #greybox{
+        top: 140vw;
+        left: 10vw;
+        height: 20vw;
+        width: 20vw;
+    }
+
+    #blackbox{
+        left: 10vw;
+        top: 180vw;
+        height: 20vw;
+        width: 20vw;
+    }
+    #triestocatch{
+        display: none;
+    }
+    #triestorun{
+        display: none;
+    }
+    #para2div{
+        display: none;
+    }
+
+
+
+}
